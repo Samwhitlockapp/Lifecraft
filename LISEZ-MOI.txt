@@ -1,0 +1,9 @@
+LifeCraft 0.7 Alpha — installation
+1. Exporte ta sauvegarde 0.6 avant toute migration.
+2. Crée un projet sur https://supabase.com/dashboard. Dans SQL Editor, exécute setup.sql une seule fois. Active l'authentification par courriel/mot de passe.
+3. Publie les fichiers index.html, manifest.json, sw.js et les deux icônes sur un hébergement statique HTTPS (par exemple GitHub Pages). Ne publie jamais tes sauvegardes personnelles ni une clé secrète. Le fichier cloud.js est une copie du module déjà intégré au HTML.
+4. Ouvre l'adresse HTTPS, importe ta sauvegarde 0.6, puis dans Paramètres saisis l'URL du projet et la clé publique publishable/anon (jamais service_role). Crée ton compte, confirme ton courriel, connecte-toi et synchronise.
+5. Sur iPhone, ouvre la même adresse dans Safari, partage > Sur l'écran d'accueil. Ouvre l'application, connecte-toi au même compte et choisis la sauvegarde en ligne lors du premier conflit.
+6. Attends la confirmation de synchronisation avant de changer d'appareil. Ne joue pas simultanément sur deux appareils. En cas de conflit, exporte les deux progressions avant de choisir : aucune fusion automatique. La déconnexion conserve les données locales : appareil personnel uniquement.
+7. Le mode hors ligne nécessite une première ouverture en ligne réussie. Les données locales peuvent être effacées par le navigateur : exporte régulièrement une sauvegarde JSON.
+Les services externes ne sont pas configurés ni testés en direct. Aucun hébergement ou abonnement créé. Les limites gratuites peuvent changer.
